@@ -1,4 +1,4 @@
-Welcome to **Terrastories ** - an open-source geostorytelling application for indigenous and other local communities to map and locate their place-based oral histories.
+Welcome to **Terrastories** - an open-source geostorytelling application for indigenous and other local communities to map and locate their place-based oral histories.
 
 This wiki is the main source of documentation for developers working with (or contributing to) the Terrastories project. If this is your first time hearing about Terrastories, we recommend starting with the [Terrastories website](https://terrastories.io).
 
