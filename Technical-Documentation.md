@@ -1,0 +1,1 @@
+This page contains technical documentation about the app and other information useful for developers contributing to Terrastories.
