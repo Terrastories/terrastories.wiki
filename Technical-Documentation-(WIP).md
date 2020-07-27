@@ -76,7 +76,7 @@ Generating a dashboard will automatically create the index, show, edit, and crea
 docker-compose exec web /bin/bash
 
 # generate dashboard for the new model
-rails generate administrate:views <ModelName>
+rails generate administrate:dashboard <ModelName>
 ```
 
 ### Using dashboard files
