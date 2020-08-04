@@ -1,3 +1,21 @@
+# The Big Picture
+
+Our long-term vision for Terrastories is that it will be so easy to use that a community elder can readily utilize the core features of the application. 
+
+Setting up Terrastories will not require running any lines of code, and adding stories will not require entering geographical coordinates. 
+
+Offline "field kit" instances of Terrastories will readily sync stories and data when coming in contact with each other, and the Terrastories database is frequently, automatically, and safely backed up. 
+
+Terrastories will be compatible with other mission-aligned open-source applications, and shares core technologies. 
+
+Terrastories will support text-to-speech for any language in its internationalization (i18n) protocol to help with learning of endangered languages and usage of the app for non-literate communities.
+
+It will be possible to "curate" the stories and places on the map using a user-friendly curriculum builder, and the speakers' biographies and photos are featured more clearly on the user interface.
+
+Community members using Terrastories will have full and granular control over who views and accesses the data, per the individual login credentials.
+
+# Narrative
+
 Somewhere, in a remote part of the world, stories are being shared in a village in the traditional way they always have; by the elders, sitting by the fire at night, duly passing along oral histories about their homelands that they learned from their ancestors, for the benefit of the younger community members sitting nearby. But something has changed. There are less youth around. Many have left the village to go work in nearby mining and logging concessions that are destroying the homelands. The few that remain are only passively listening, more engrossed in their phones. Without a proper listener, the words of the elders are ineffective, and they vanish in the air. Soon, the elders will pass along too, and with them their vast and ancient ancestral wisdom.
 
 One concerned community member, Maaike, decides to take action. Maaike has lived equal parts in the modern city and in the village, and is fluent in both worlds. She knows the power that digital media and the internet hold for preserving knowledge and for captivating the youth. She realizes that the words of the elders demonstrate the importance of caring for and protecting the community’s homelands, instead of permitting outsiders to destroy it. So, Maaike starts videorecording the elders to ensure that their stories live on for future generations. But she needs a way to show to the community, and to the outsiders, how the elders’ knowledge maps onto the homelands, which are being threatened. The traditional leadership is calling meetings in the village to discuss important matters about the future, but there is no internet there to stream videos or zoom in on digital maps.
