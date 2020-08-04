@@ -1,3 +1,5 @@
+* [Article: GEO Indigenous Hack4Covid: Terrastories is Preserving History Using Storytelling and Geo-mapping: Space in Africa, August 3, 2020](https://africanews.space/geo-indigenous-hack4covid-terrastories-is-preserving-history-using-storytelling-and-geo/)
+
 * [Video: Terrastories submission for the GEO Indigenous Covid-19 Hackathon 2020: Lapi Wowapi Challenge, June 6, 2020](https://www.youtube.com/watch?v=sVKajRWXcng)
 
 * [Video: Mapping and safeguarding indigenous oral histories using an open source tool @ CSVconf, May 14, 2020](https://www.youtube.com/watch?v=j-mDnMjDnq4&feature=emb_title)
