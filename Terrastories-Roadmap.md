@@ -25,7 +25,7 @@ _These are projects currently being worked on, or in the queue_
 
 * ~~Make it possible to switch between online and "Field Kit" (offline) mode~~
 * **Resolve database / media asset persistence issues** (please get in touch with @rudokemper)
-* Create a more user-friendly "please wait, Terrastories is loading" screen when the app is still initializing
+* Create a more user-friendly "please wait, Terrastories is loading" screen when the app is still initializing (some work/documentation on this closed issue here [69](https://github.com/Terrastories/terrastories/issues/69))
 * Envision and create compatibility between Terrastories and Terraso (platform for integrative landscape management)
 * Resolving a set of issues/bugs with the importer:
   * Allow rows without media attachment to upload [476](https://github.com/Terrastories/terrastories/issues/476)
