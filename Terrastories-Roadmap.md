@@ -1,3 +1,5 @@
+Updated on August 4, 2020.
+
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
 **Note**: some of this work is fully scoped out and described in Github Issues, some of it is WIP (work in progress), and some projects are only in a conceptual phase. 
