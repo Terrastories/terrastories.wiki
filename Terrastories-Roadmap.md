@@ -1,4 +1,4 @@
-Updated on August 4, 2020.
+Updated on August 7, 2020.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -65,6 +65,10 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
 * Adding font glyphs and sprites [205](https://github.com/Terrastories/terrastories/issues/205)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+
+### Demo
+
+* Set up a "real life" community demo on Azure or AWS
 
 # Long term 
 
