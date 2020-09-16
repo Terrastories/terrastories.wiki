@@ -75,6 +75,7 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 _These are ideas yet to be fully schematized, but a sense of where things are headed. The ideas can be individually scoped for a build-a-thon or seed funding_
 
 * Complete redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+* Toggling between multiple layers / maps
 * Compatibility with other mission-aligned applications such as Mapeo and Mapeo Mobile
 * Different database solutions, such as for sharing between instances (such as p2p), or integration with cloud platforms 
 * Mobile application version of Terrastories
