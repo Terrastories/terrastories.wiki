@@ -19,12 +19,12 @@ _These are projects currently being worked on, or in the queue_
 * Improving the presentation of Place marker popups (and enabling the user to enlarge the content to full screen) [350](https://github.com/Terrastories/terrastories/issues/350)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists (_Issues 409-413_)
 * Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed [404](https://github.com/Terrastories/terrastories/issues/404)
-* Add ability to delete media when uploaded [229](https://github.com/Terrastories/terrastories/issues/229)
+* Add ability to delete media when uploaded [521](https://github.com/Terrastories/terrastories/issues/521)
 
 ### Back end
 
 * ~~Make it possible to switch between online and "Field Kit" (offline) mode~~
-* **Resolve database / media asset persistence issues** (please get in touch with @rudokemper)
+* ~Resolve database / media asset persistence issues~
 * Create a more user-friendly "please wait, Terrastories is loading" screen when the app is still initializing (some work/documentation on this closed issue here [69](https://github.com/Terrastories/terrastories/issues/69))
 * Envision and create compatibility between Terrastories and Terraso (platform for integrative landscape management)
 * Resolving a set of issues/bugs with the importer:
