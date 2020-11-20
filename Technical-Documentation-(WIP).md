@@ -62,6 +62,7 @@ For each of our models, there is
 * Create view - Allows you to create a new record.
 * Importer - Allows you to bulk upload records. These are specific and hardcoded for each model (except User) and handled in each Model's file. For example, see [Story#import_csv](https://github.com/Terrastories/terrastories/blob/master/rails/app/models/story.rb).
 * Importer UI exists on the [Index view](https://github.com/Terrastories/terrastories/blob/master/rails/app/views/admin/application/index.html.erb#L68) of each Model, which is using a custom administrate view.
+* Importer Controllers - Each model has an Adminstrate controller generated where we can override or add additional routes. There is a related `import_csv` action for each model that handles imports.
 
 ## Generating & Using Administrate Dashboards
 
