@@ -78,6 +78,7 @@ _These are ideas yet to be fully schematized, but a sense of where things are he
 
 * Redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Redesign and streamlining of CSV importer process
+* Sharing between Terrastories communities
 * Full screen toggle for stories (a view more centered around the stories than the map)
 * Toggling between multiple layers / maps
 * Ability to set map layers shown per story
