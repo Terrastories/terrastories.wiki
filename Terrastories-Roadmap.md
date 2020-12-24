@@ -20,7 +20,7 @@ _These are projects currently being worked on, or in the queue_
 ### Rails CMS
 
 * **Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed** [486](https://github.com/Terrastories/terrastories/issues/486)
-* **Set map center, extent, zoom, pitch, and bearing for a community in Theme** [587](https://github.com/Terrastories/terrastories/issues/587
+* **Set map center, extent, zoom, pitch, and bearing for a community in Theme** [587](https://github.com/Terrastories/terrastories/issues/587)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
 * Create a "topic" field for story and add it to Administrate views and sidebar filter [588](https://github.com/Terrastories/terrastories/issues/588)
 
