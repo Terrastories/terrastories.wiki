@@ -20,15 +20,15 @@ _These are projects currently being worked on, or in the queue_
 ### Rails CMS
 
 * **Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed** [486](https://github.com/Terrastories/terrastories/issues/486)
+* **Set map center, extent, zoom, pitch, and bearing for a community in Theme** [587](https://github.com/Terrastories/terrastories/issues/587
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
-* Set map center, extent, zoom, pitch, and bearing for a community in Theme [587](https://github.com/Terrastories/terrastories/issues/587)
 * Create a "topic" field for story and add it to Administrate views and sidebar filter [588](https://github.com/Terrastories/terrastories/issues/588)
 
 ### Map
 
 * Add minimap and navigation controls to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
 * Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
-* **Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories**
+* Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories
 
 ### Back end
 
