@@ -74,11 +74,12 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 
 _These are ideas yet to be fully schematized, but a sense of where things are headed. The ideas can be individually scoped for a build-a-thon or seed funding_
 
-* Complete redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+* Redesign of Eeitor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Full screen toggle for stories (a view more centered around the stories than the map)
 * Toggling between multiple layers / maps
-* Compatibility with other mission-aligned applications such as Mapeo and Mapeo Mobile
-* Different database solutions, such as for sharing between instances (such as p2p), or integration with cloud platforms 
+* Ability to set map layers shown per story
+* Incorporating Mapeo's offline map download script and workflow
+* Synchronization between Terrastories instances (such as via p2p), or with a primary cloud instance
 * Mobile application version of Terrastories
 * "Elder in your pocket" geofencing notifications when you come in proximity to a place and want to hear the story
 * Create or decide upon a better FOSS license ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
