@@ -16,10 +16,19 @@ _These are projects currently being worked on, or in the queue_
 ### UX/UI
 
 * Adding a new feature called a curriculum builder enabling users to create their own story lists ([epic: curriculum builder](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+curriculum+builder%22))
+
+### Rails CMS
+
 * **Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed** [486](https://github.com/Terrastories/terrastories/issues/486)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
 * Set map center, extent, zoom, pitch, and bearing for a community in Theme [587](https://github.com/Terrastories/terrastories/issues/587)
 * Create a "topic" field for story and add it to Administrate views and sidebar filter [588](https://github.com/Terrastories/terrastories/issues/588)
+
+### Map
+
+* Add minimap and navigation controls to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
+* Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
+* **Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories**
 
 ### Back end
 
@@ -31,12 +40,6 @@ _These are projects currently being worked on, or in the queue_
   * Make errors visible when the importer fails [268](https://github.com/Terrastories/terrastories/issues/268)
   * Document CSV importer format in Administrate [420](https://github.com/Terrastories/terrastories/issues/420)
 
-### Map
-
-* Add minimap and navigation controls to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
-* Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
-* **Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories**
-
 # Medium term
 
 _These are projects that are relatively scoped out, and/or written up in tickets but not yet claimed or planned for development_
@@ -45,15 +48,14 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 
 * Improving the presentation of Place marker popups (and enabling the user to enlarge the content to full screen) [350](https://github.com/Terrastories/terrastories/issues/350)
 * Add coach marks / overlay for first load of the map [347](https://github.com/Terrastories/terrastories/issues/347)
-* Make it possible to add PDFs to Story cards [403](https://github.com/Terrastories/terrastories/issues/403)
-* Make it possible to play an audio file when opening a place marker [401](https://github.com/Terrastories/terrastories/issues/401), [402](https://github.com/Terrastories/terrastories/issues/402)
 * Implementing a new sidebar UI (as per this wireframe for [Desktop](https://drive.google.com/file/d/1rYXKAbidpudB-MXoOBceDVJmQ5vSu2ah/view?usp=sharing) and [Mobile](https://drive.google.com/file/d/104FZFtimivx4owGbghW7q-tNWaISCgL8/view?usp=sharing))
 * Add visual "seen" cue to show which markers have been opened and which videos played [217](https://github.com/Terrastories/terrastories/issues/217)
+
+### Rails CMS
+
+* Make it possible to add PDFs to Story cards [403](https://github.com/Terrastories/terrastories/issues/403)
+* Make it possible to play an audio file when opening a place marker [401](https://github.com/Terrastories/terrastories/issues/401), [402](https://github.com/Terrastories/terrastories/issues/402)
 * Allow admin to set the different Filter categories ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
-
-### Back end
-
-* Complete tests coverage ([epic: tests](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+tests%22))
 * Add ability to export / backup data and assets via Administrate / UI ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Granulated user permissions, making it possible to set the restricted stories per username ([epic: granulated user permissions for stories](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+granulated+user+permissions+for+stories%22))
 
@@ -63,6 +65,10 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
 * Adding font glyphs and sprites for offline mode [205](https://github.com/Terrastories/terrastories/issues/205)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+
+### Back end
+
+* Complete tests coverage ([epic: tests](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+tests%22))
 
 # Long term 
 
