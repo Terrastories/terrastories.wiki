@@ -38,7 +38,8 @@ _These are projects currently being worked on, or in the queue_
   * Allow rows without media attachment to upload [476](https://github.com/Terrastories/terrastories/issues/476)
   * Ensure that duplicate items cannot be added using the importer [224](https://github.com/Terrastories/terrastories/issues/224)
   * Make errors visible when the importer fails [268](https://github.com/Terrastories/terrastories/issues/268)
-  * Document CSV importer format in Administrate [420](https://github.com/Terrastories/terrastories/issues/420)
+  * Add helpful notes about importing CSVs to Speakers and Places views in Administrate [589](https://github.com/Terrastories/terrastories/issues/589)
+
 
 # Medium term
 
@@ -70,11 +71,13 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 
 * Complete tests coverage ([epic: tests](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+tests%22))
 
+
 # Long term 
 
 _These are ideas yet to be fully schematized, but a sense of where things are headed. The ideas can be individually scoped for a build-a-thon or seed funding_
 
-* Redesign of Eeitor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+* Redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+* Redesign and streamlining of CSV importer process
 * Full screen toggle for stories (a view more centered around the stories than the map)
 * Toggling between multiple layers / maps
 * Ability to set map layers shown per story
