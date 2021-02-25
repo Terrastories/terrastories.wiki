@@ -1,3 +1,5 @@
+* [Article: Open-source volunteerism and oral histories mapping, during a pandemic: Terrastories 2020 in review 🌏💬, December 31, 2020](https://terrastories.io/open-source-volunteerism-and-oral-histories-mapping-during-a-pandemic-terrastories-2020-in-review/)
+
 * [Video: Terrastories demo - Indigenous Mapping Workshop, November 15, 2020](https://www.youtube.com/watch?v=jiWVxZefNGk)
 
 * [Article: GEO Indigenous Hack4Covid: Terrastories is Preserving History Using Storytelling and Geo-mapping: Space in Africa, August 3, 2020](https://africanews.space/geo-indigenous-hack4covid-terrastories-is-preserving-history-using-storytelling-and-geo/)
