@@ -1,11 +1,9 @@
-Updated on December 24, 2020.
+Updated on September 9, 2021.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
 **Note**: some of this work is fully scoped out and described in Github Issues, some of it is WIP (work in progress), and some projects are only in a conceptual phase. 
 If you are interested in contributing to one of these projects but can't find any relevant issues, please [get in touch with us](https://github.com/Terrastories/terrastories/wiki/Join-the-conversation!)!
-
-Current priority (mission-critical or help wanted) issues are **bolded**.
 
 # Short term
 
@@ -19,10 +17,10 @@ _These are projects currently being worked on, or in the queue_
 
 ### Rails CMS
 
-* **Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed** [486](https://github.com/Terrastories/terrastories/issues/486)
-* **Set map center, extent, zoom, pitch, and bearing for a community in Theme** [587](https://github.com/Terrastories/terrastories/issues/587)
+* Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed [486](https://github.com/Terrastories/terrastories/issues/486)
+* Permit users to log in / sign up with a username in addition to email [606](https://github.com/Terrastories/terrastories/issues/606)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
-* Create a "topic" field for story and add it to Administrate views and sidebar filter [588](https://github.com/Terrastories/terrastories/issues/588)
+* Improvements across the board for our Administrative dashboards / views ([epic: improve Administrate](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+improving+Administrate%22))
 
 ### Map
 
@@ -64,7 +62,6 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 
 * Add a map legend [174](https://github.com/Terrastories/terrastories/issues/174)
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
-* Adding font glyphs and sprites for offline mode [205](https://github.com/Terrastories/terrastories/issues/205)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 
 ### Back end
