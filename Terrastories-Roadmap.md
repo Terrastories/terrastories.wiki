@@ -1,4 +1,4 @@
-Updated on September 9, 2021.
+Updated on October 8, 2021.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -17,7 +17,7 @@ _These are projects currently being worked on, or in the queue_
 
 ### Rails CMS
 
-* Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed [486](https://github.com/Terrastories/terrastories/issues/486)
+* Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed (issues need to be rewritten)
 * Permit users to log in / sign up with a username in addition to email [606](https://github.com/Terrastories/terrastories/issues/606)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
 * Improvements across the board for our Administrative dashboards / views ([epic: improve Administrate](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+improving+Administrate%22))
@@ -26,7 +26,7 @@ _These are projects currently being worked on, or in the queue_
 
 * Add minimap and navigation controls to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
 * Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
-* Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories
+* Implementing Mapbox GL JS 2 (with 3D terrain rendering) as an option for online instances of Terrastories [618](https://github.com/Terrastories/terrastories/issues/618)
 
 ### Back end
 
@@ -57,6 +57,7 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 * Allow admin to set the different Filter categories ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Add ability to export / backup data and assets via Administrate / UI ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Granulated user permissions, making it possible to set the restricted stories per username ([epic: granulated user permissions for stories](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+granulated+user+permissions+for+stories%22))
+* Import media for online servers (issue to be written / scoped out)
 
 ### Map
 
