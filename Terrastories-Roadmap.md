@@ -1,4 +1,4 @@
-Updated on October 8, 2021.
+Updated on October 11, 2021.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -58,6 +58,8 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 * Add ability to export / backup data and assets via Administrate / UI ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Granulated user permissions, making it possible to set the restricted stories per username ([epic: granulated user permissions for stories](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+granulated+user+permissions+for+stories%22))
 * Import media for online servers (issue to be written / scoped out)
+* Set which optional fields are shown to a community (super-admin ability)
+* Set which fields are used as filters for a community (super-admin ability)
 
 ### Map
 
@@ -74,6 +76,7 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 
 _These are ideas yet to be fully schematized, but a sense of where things are headed. The ideas can be individually scoped for a build-a-thon or seed funding_
 
+* Public community mode and UI for accessing communities without logging in
 * Redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Redesign and streamlining of CSV importer process
 * Sharing between Terrastories communities
