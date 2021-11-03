@@ -18,6 +18,7 @@ _These are projects currently being worked on, or in the queue_
 ### Rails CMS
 
 * Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed (issues need to be rewritten)
+* Toggle to set which languages show up for a community (704)[https://github.com/Terrastories/terrastories/issues/704]
 * Permit users to log in / sign up with a username in addition to email [606](https://github.com/Terrastories/terrastories/issues/606)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
 * Improvements across the board for our Administrative dashboards / views ([epic: improve Administrate](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+improving+Administrate%22))
@@ -60,7 +61,6 @@ _These are projects that are relatively scoped out, and/or written up in tickets
 * Import media for online servers (issue to be written / scoped out)
 * Set which optional fields are shown to a community (super-admin ability)
 * Set which fields are used as filters for a community (super-admin ability)
-* Toggle to set which languages show up for a community
 
 ### Map
 
