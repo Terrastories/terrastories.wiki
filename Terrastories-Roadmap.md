@@ -11,6 +11,12 @@ _These are projects currently being worked on, or in the queue_
 
 ### **Bug Squashing: see issues tagged as [bug](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3Abug)**
 
+### Issues that need to be scoped out for Github tickets:
+
+* Change `Topic`, `Language` field to allow multiple values instead of just one.
+* Create `Caption` field in Stories and Places models; display in story cards and place marker popups, respectively.
+* Create `Links` field for Stories; display in story cards.
+
 ### UX/UI
 
 * Adding a new feature called a curriculum builder enabling users to create their own story lists ([epic: curriculum builder](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+curriculum+builder%22))
@@ -18,7 +24,7 @@ _These are projects currently being worked on, or in the queue_
 ### Rails CMS
 
 * Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed (issues need to be rewritten)
-* Toggle to set which languages show up for a community (704)[https://github.com/Terrastories/terrastories/issues/704]
+* Toggle to set which languages show up for a community [704](https://github.com/Terrastories/terrastories/issues/704)
 * Permit users to log in / sign up with a username in addition to email [606](https://github.com/Terrastories/terrastories/issues/606)
 * Set the Terrastories color scheme for a community in Theme [585](https://github.com/Terrastories/terrastories/issues/585)
 * Improvements across the board for our Administrative dashboards / views ([epic: improve Administrate](https://github.com/Terrastories/terrastories/issues?q=is%3Aissue+is%3Aopen+label%3A%22epic%3A+improving+Administrate%22))
