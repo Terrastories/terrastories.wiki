@@ -1,4 +1,4 @@
-Updated on November 3, 2021.
+Updated on January 24, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
