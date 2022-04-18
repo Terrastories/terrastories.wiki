@@ -8,7 +8,7 @@ Issues marked as `ATALM` are in scope of a currently funded project with a dedic
 
 If you are interested in contributing to one of these projects but can't find any relevant issues or don't know where to start, please [get in touch with us](https://github.com/Terrastories/terrastories/wiki/Join-the-conversation!)!
 
-_Short to Medium Term_
+# Short to Medium Term
 
 ### Rails CMS
 
