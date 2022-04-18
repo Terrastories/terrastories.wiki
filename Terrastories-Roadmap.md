@@ -51,6 +51,7 @@ _Short to Medium Term_
 * Integrate custom error pages into Rails MVC structure (fix logos not working)
 * Improve title tags across the app [760](https://github.com/Terrastories/terrastories/discussions/760)
 * Color scheme / custom icons for place markers (ATALM)
+* Mark optional fields as optional in admin UI
 
 ### Map
 
