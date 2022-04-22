@@ -14,6 +14,7 @@ If you are interested in contributing to one of these projects but can't find an
 
 * Separate React from Rails back end (ATALM)
 * Improve installation workflow / convenience scripts (ATALM)
+* Improve offline mode onboarding (ATALM)
 * Build new admin UI (ATALM)
 
 ### Rails CMS
@@ -35,7 +36,7 @@ If you are interested in contributing to one of these projects but can't find an
 * Integrate custom error pages into Rails MVC structure (fix logos not working) (post-refactor)
 * Improve title tags across the app [760](https://github.com/Terrastories/terrastories/discussions/760) (post-refactor)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon
-* Mark optional fields as optional in admin UI
+* Mark optional fields as optional in admin UI (post-refactor)
 
 # Short to Medium Term
 
