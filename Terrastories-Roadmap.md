@@ -70,7 +70,7 @@ If you are interested in contributing to one of these projects but can't find an
 
 ### Map
 
-* Add minimap and navigation controls to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
+* Add minimap to "Field Kit" (offline) mode [448](https://github.com/Terrastories/terrastories/issues/448), [447](https://github.com/Terrastories/terrastories/issues/447)
 * Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
