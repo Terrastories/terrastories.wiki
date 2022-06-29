@@ -1,4 +1,4 @@
-Updated on April 21, 2022.
+Updated on June 29, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -24,6 +24,7 @@ If you are interested in contributing to one of these projects but can't find an
   * Create `Caption` field in Stories and Places models; display in story cards and place marker popups below photos, respectively (ATALM)
   * Create `Links` nested fields for Stories (starting with one, and ability to add more); display as bullets in story cards (ATALM)
   * Make it possible to add PDFs to Story cards (ATALM)
+  * Add caption field for videos (ATALM)
 
 * User authentication & permissions
   * Granular user permissions, making it possible to set the restricted stories per username, and allow for private stories created by and only visible to logged in user (ATALM)
