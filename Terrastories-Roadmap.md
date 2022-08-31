@@ -1,4 +1,4 @@
-Updated on June 29, 2022.
+Updated on August 31, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -38,6 +38,7 @@ If you are interested in contributing to one of these projects but can't find an
 * Improve title tags across the app [760](https://github.com/Terrastories/terrastories/discussions/760) (post-refactor)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon
 * Mark optional fields as optional in admin UI (post-refactor)
+* Add ability to "pin" a story and popup to be the default first to open when loading Terrastories
 
 # Short to Medium Term
 
