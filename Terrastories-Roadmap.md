@@ -15,22 +15,22 @@ If you are interested in contributing to one of these projects but can't find an
 ### Rails CMS
 
 * Data structures
-  * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (ATALM)
+  * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (post-refactor)
   * Create `Caption` field in Stories and Places models; display in story cards and place marker popups below photos, respectively (ATALM)
   * Create `Links` nested fields for Stories (starting with one, and ability to add more); display as bullets in story cards (ATALM)
-  * Make it possible to add PDFs to Story cards (ATALM)
+  * Make it possible to add PDFs to Story cards (ATALM) [974](https://github.com/Terrastories/terrastories/issues/794)
   * Add caption field for videos (ATALM)
 
 * User authentication & permissions
-  * Granular user permissions, making it possible to set the restricted stories per username, and allow for private stories created by and only visible to logged in user (ATALM)
+  * Granular user permissions, making it possible to set the restricted stories per username, and allow for private stories created by and only visible to logged in user (ATALM) [801](https://github.com/Terrastories/terrastories/issues/801)
 
 ### UX/UI
 
-* Public community mode and UI for accessing communities without logging in (ATALM)
+* Public community mode and UI for accessing communities without logging in (ATALM) [799](https://github.com/Terrastories/terrastories/issues/799)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists (ATALM)
-* Color scheme / custom icons for place markers (ATALM)
-* Improve title tags across the app [760](https://github.com/Terrastories/terrastories/discussions/760) (post-refactor)
-* Add "Home Button" image upload to Themes to set your own Nav controls icon
+* Color scheme / custom icons for place markers (ATALM) [800](https://github.com/Terrastories/terrastories/issues/800)
+* Improve title tags across the app [795](https://github.com/Terrastories/terrastories/issues/795)
+* Add "Home Button" image upload to Themes to set your own Nav controls icon [811](https://github.com/Terrastories/terrastories/issues/811)
 * Mark optional fields as optional in admin UI (post-refactor)
 * Add ability to "pin" a story and popup to be the default first to open when loading Terrastories
 
@@ -47,19 +47,15 @@ If you are interested in contributing to one of these projects but can't find an
 * Importing & exporting data
   * Add ability to export / backup data and assets via admin UI ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
   * Import media for online servers (issue to be written / scoped out)
-  * Allow rows without media attachment to upload [476](https://github.com/Terrastories/terrastories/issues/476)
-  * Ensure that duplicate items cannot be added using the importer [224](https://github.com/Terrastories/terrastories/issues/224)
-  * Make errors visible when the importer fails [268](https://github.com/Terrastories/terrastories/issues/268)
-  * Add helpful notes about importing CSVs to Speakers and Places views in Administrate [589](https://github.com/Terrastories/terrastories/issues/589)
 
 * User authentication & permissions
-  * Permit users to log in / sign up with a username in addition to email [606](https://github.com/Terrastories/terrastories/issues/606)
+  * Permit users to log in / sign up with a username in addition to email [797](https://github.com/Terrastories/terrastories/issues/797)
 
 * Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed (issues need to be rewritten)
 
 ### UX/UI
 
-* Add full size / enlarged image mode for marker popups & content [350](https://github.com/Terrastories/terrastories/issues/350)
+* Add full size / enlarged image mode for marker popups & content [796](https://github.com/Terrastories/terrastories/issues/796)
 * Add coach marks / overlay for first load of the map [347](https://github.com/Terrastories/terrastories/issues/347)
 * Create an introductory panel before displaying the StoryList in Map view [762](https://github.com/Terrastories/terrastories/discussions/762)
 * Implementing a new sidebar UI (per this wireframe for [Desktop](https://drive.google.com/file/d/1rYXKAbidpudB-MXoOBceDVJmQ5vSu2ah/view?usp=sharing) and [Mobile](https://drive.google.com/file/d/104FZFtimivx4owGbghW7q-tNWaISCgL8/view?usp=sharing))
