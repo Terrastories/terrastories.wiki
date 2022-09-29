@@ -1,8 +1,6 @@
-Updated on August 31, 2022.
+Updated on September 29, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
-
-**Note**: We are currently undergoing a [major refactor](https://github.com/Terrastories/terrastories/issues/720) and the roadmap will shift substantially when completed. The work listed below still reflects what we are planning, but may have to be rescoped.  
 
 Issues marked as `ATALM` are in scope of a currently funded project with a dedicated software developer working on them.
 
@@ -13,9 +11,6 @@ If you are interested in contributing to one of these projects but can't find an
 ### Refactor
 
 * Separate React from Rails back end (ATALM)
-* Improve installation workflow / convenience scripts (ATALM)
-* Improve offline mode onboarding (ATALM)
-* Build new admin UI (ATALM)
 
 ### Rails CMS
 
@@ -34,7 +29,6 @@ If you are interested in contributing to one of these projects but can't find an
 * Public community mode and UI for accessing communities without logging in (ATALM)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists (ATALM)
 * Color scheme / custom icons for place markers (ATALM)
-* Integrate custom error pages into Rails MVC structure (fix logos not working) (post-refactor)
 * Improve title tags across the app [760](https://github.com/Terrastories/terrastories/discussions/760) (post-refactor)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon
 * Mark optional fields as optional in admin UI (post-refactor)
@@ -74,7 +68,6 @@ If you are interested in contributing to one of these projects but can't find an
 ### Map
 
 * Add minimap to "Field Kit" (offline) mode [447](https://github.com/Terrastories/terrastories/issues/447)
-* Let's implement clustering for points on the map [579](https://github.com/Terrastories/terrastories/issues/579)
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 
@@ -97,4 +90,5 @@ _These are ideas yet to be fully schematized, but a sense of where things are he
 * Synchronization between Terrastories instances (such as via p2p), or with a primary cloud instance
 * Mobile application version of Terrastories
 * "Elder in your pocket" geofencing notifications when you come in proximity to a place and want to hear the story
+* [StellarStories](https://docs.google.com/document/d/1rtA1vfQfFA4PmUQMKHlzVAkpGiVh7mxbUaF5iAIG0Ho/edit)
 * Create or decide upon a better FOSS license ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
