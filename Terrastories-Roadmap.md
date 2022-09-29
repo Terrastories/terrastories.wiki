@@ -15,11 +15,11 @@ If you are interested in contributing to one of these projects but can't find an
 ### Rails CMS
 
 * Data structures
-  * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (post-refactor)
   * Create `Caption` field in Stories and Places models; display in story cards and place marker popups below photos, respectively (ATALM)
   * Create `Links` nested fields for Stories (starting with one, and ability to add more); display as bullets in story cards (ATALM)
   * Make it possible to add PDFs to Story cards (ATALM) [974](https://github.com/Terrastories/terrastories/issues/794)
   * Add caption field for videos (ATALM)
+  * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (post-refactor)
 
 * User authentication & permissions
   * Granular user permissions, making it possible to set the restricted stories per username, and allow for private stories created by and only visible to logged in user (ATALM) [801](https://github.com/Terrastories/terrastories/issues/801)
@@ -27,12 +27,12 @@ If you are interested in contributing to one of these projects but can't find an
 ### UX/UI
 
 * Public community mode and UI for accessing communities without logging in (ATALM) [799](https://github.com/Terrastories/terrastories/issues/799)
-* Adding a new feature called a curriculum builder enabling users to create their own story lists (ATALM)
 * Color scheme / custom icons for place markers (ATALM) [800](https://github.com/Terrastories/terrastories/issues/800)
 * Improve title tags across the app [795](https://github.com/Terrastories/terrastories/issues/795)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon [811](https://github.com/Terrastories/terrastories/issues/811)
 * Mark optional fields as optional in admin UI (post-refactor)
 * Add ability to "pin" a story and popup to be the default first to open when loading Terrastories
+* Adding a new feature called a curriculum builder enabling users to create their own story lists
 
 # Short to Medium Term
 
@@ -66,6 +66,7 @@ If you are interested in contributing to one of these projects but can't find an
 * Add minimap to "Field Kit" (offline) mode [447](https://github.com/Terrastories/terrastories/issues/447)
 * Modify rotate button to allow switching between North and orientation defined by user [169](https://github.com/Terrastories/terrastories/issues/169)
 * In addition to storied Place markers, add storied Place polygons to the map ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
+* Show different map layers depending on story that is chosen
 
 ### Back end
 
@@ -80,7 +81,6 @@ _These are ideas yet to be fully schematized, but a sense of where things are he
 * Sharing between Terrastories communities
 * Full screen toggle for stories (a view more centered around the stories than the map)
 * Toggling between multiple layers / maps
-* Ability to set map layers shown per story
 * Find a way to display / navigate different places that are associated with a single Story
 * Incorporating Mapeo's offline map download script and workflow
 * Synchronization between Terrastories instances (such as via p2p), or with a primary cloud instance
