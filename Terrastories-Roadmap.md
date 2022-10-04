@@ -30,8 +30,7 @@ If you are interested in contributing to one of these projects but can't find an
 * Color scheme / custom icons for place markers (ATALM) [800](https://github.com/Terrastories/terrastories/issues/800)
 * Improve title tags across the app [795](https://github.com/Terrastories/terrastories/issues/795)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon [811](https://github.com/Terrastories/terrastories/issues/811)
-* Mark optional fields as optional in admin UI (post-refactor)
-* Add ability to "pin" a story and popup to be the default first to open when loading Terrastories
+* Add ability to "pin" a story and popup to be the default first to open when loading Terrastories [825](https://github.com/Terrastories/terrastories/issues/825)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists
 
 # Short to Medium Term
