@@ -1,4 +1,4 @@
-Updated on September 29, 2022.
+Updated on November 14, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -31,6 +31,9 @@ If you are interested in contributing to one of these projects but can't find an
 * Improve title tags across the app [795](https://github.com/Terrastories/terrastories/issues/795)
 * Add "Home Button" image upload to Themes to set your own Nav controls icon [811](https://github.com/Terrastories/terrastories/issues/811)
 * Add ability to "pin" a story and popup to be the default first to open when loading Terrastories [825](https://github.com/Terrastories/terrastories/issues/825)
+* Add ability to sort the order of media attachments to be sorted (issue to be added)
+* Add ability to sort the order of stories (issue to be added)
+* Add ability to filter by type of content (see stories with video only, photo only, etc.) (issue to be added)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists
 
 # Short to Medium Term
@@ -46,9 +49,6 @@ If you are interested in contributing to one of these projects but can't find an
 * Importing & exporting data
   * Add ability to export / backup data and assets via admin UI ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
   * Import media for online servers (issue to be written / scoped out)
-
-* User authentication & permissions
-  * Permit users to log in / sign up with a username in addition to email [797](https://github.com/Terrastories/terrastories/issues/797)
 
 * Make it possible to add media content hosted elsewhere (ie YouTube, Vimeo) as an embed (issues need to be rewritten)
 
@@ -78,12 +78,12 @@ _These are ideas yet to be fully schematized, but a sense of where things are he
 * Redesign of Editor/admin back end UX/UI, with more of the core adding/editing functionality taking place directly on the map view (for example, adding points on the map, and editing stories) ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
 * Redesign and streamlining of CSV importer process
 * Sharing between Terrastories communities
-* Full screen toggle for stories (a view more centered around the stories than the map)
+* Full screen toggle for stories (a "Story-first" view more centered around the stories than the map)
 * Toggling between multiple layers / maps
 * Find a way to display / navigate different places that are associated with a single Story
 * Incorporating Mapeo's offline map download script and workflow
 * Synchronization between Terrastories instances (such as via p2p), or with a primary cloud instance
 * Mobile application version of Terrastories
 * "Elder in your pocket" geofencing notifications when you come in proximity to a place and want to hear the story
-* [StellarStories](https://docs.google.com/document/d/1rtA1vfQfFA4PmUQMKHlzVAkpGiVh7mxbUaF5iAIG0Ho/edit)
+* [StellarStories](https://github.com/terrastories/stellarstories)
 * Create or decide upon a better FOSS license ([more info here](https://docs.google.com/document/d/1FmWs9d-t5bM7RKLnPAeJ6ebMAJeuFXQ23JDXgIWVsEo/edit?usp=sharing))
