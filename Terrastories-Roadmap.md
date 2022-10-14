@@ -20,6 +20,7 @@ If you are interested in contributing to one of these projects but can't find an
   * Make it possible to add PDFs to Story cards (ATALM) [974](https://github.com/Terrastories/terrastories/issues/794)
   * Add caption field for videos (ATALM)
   * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (post-refactor)
+  * Better validations to prevent media files that don't render e.g. 3gp from being uploaded to Story media field (issue to be written)
 
 * User authentication & permissions
   * Granular user permissions, making it possible to set the restricted stories per username, and allow for private stories created by and only visible to logged in user (ATALM) [801](https://github.com/Terrastories/terrastories/issues/801)
