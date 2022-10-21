@@ -1,4 +1,4 @@
-Updated on November 14, 2022.
+Updated on November 21, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -36,6 +36,10 @@ If you are interested in contributing to one of these projects but can't find an
 * Add ability to sort the order of stories (issue to be added)
 * Add ability to filter by type of content (see stories with video only, photo only, etc.) (issue to be added)
 * Adding a new feature called a curriculum builder enabling users to create their own story lists
+
+### Offline deployment
+
+* Expanding the script setup to include a Field Kit (Hotspot) deployment workflow (see discussion [here](https://github.com/Terrastories/terrastories/pull/851))
 
 # Short to Medium Term
 
