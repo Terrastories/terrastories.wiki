@@ -1,4 +1,4 @@
-Updated on November 21, 2022.
+Updated on October 28, 2022.
 
 _Please see our [Vision Statement](https://github.com/Terrastories/terrastories/wiki/Vision-Statement) to get a big picture sense of where we're heading as well._
 
@@ -20,6 +20,7 @@ If you are interested in contributing to one of these projects but can't find an
   * Make it possible to add PDFs to Story cards (ATALM) [974](https://github.com/Terrastories/terrastories/issues/794)
   * Add caption field for videos (ATALM)
   * Change `Topic`, `Language`, `Type of Place` field to allow multiple values (tags) instead of just one (post-refactor)
+  * Turn these fields along with `Region` into typeahead (post-refactor)
   * Better validations to prevent media files that don't render e.g. 3gp from being uploaded to Story media field (issue to be written)
 
 * User authentication & permissions
