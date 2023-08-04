@@ -35,6 +35,7 @@ If you are interested in contributing to one of these projects but can't find an
 * Add ability to sort the order of stories
 * Add ability to filter by type of content (see stories with video only, photo only, etc.)
 * Adding a new feature called Curriculum Builder enabling users to create their own story lists
+* When adding a new Place, ability to remove media attachments once attached
 
 # Short to Medium Term
 
