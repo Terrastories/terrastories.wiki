@@ -1,3 +1,0 @@
-* Join us on Slack! We are on the Ruby for Good slack in channel #terrastories: https://rubyforgood.herokuapp.com/
-
-* We are currently hosting weekly "Pair-a-stories" Zoom meetups for anyone working on Terrastories,where we check in how people are doing, run through things, and pair on projects. These are usually on Sunday from 2pm-5pm EST, but check in with us in the #terrastories channel above to stay up to date 🙂
