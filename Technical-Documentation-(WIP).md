@@ -1,5 +1,7 @@
 This page contains technical documentation about the app and other information useful for developers contributing to Terrastories.
 
+### _As of 2023, this is highly outdated._
+
 # Contents
 1. [Overview of the Application](https://github.com/Terrastories/terrastories/wiki/Technical-Documentation-(WIP)#overview)
 2. [Policies - User Permissions](https://github.com/Terrastories/terrastories/wiki/Technical-Documentation-(WIP)#policies---user-permissions)
